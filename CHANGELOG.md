@@ -1,5 +1,13 @@
 # Changelog
 
+## [3.9.0] - 2026-09-11
+
+### Fixed
+- **National Dex 1.2.x now shows correct Pokémon data** — on 1.2.0 / 1.2.1 ROMs the tracker read every party Pokémon with the old data layout, so species, level, HP, stats, and types all came out as garbage (wrong species numbers, impossible HP values, Lv.0). The newer Nat. Dex releases enlarged their internal Pokémon record, and the tracker now reads the correct layout straight from the ROM, so your party displays accurately. Earlier Nat. Dex (1.1.x) and non-Nat. Dex games are unaffected.
+- **Enemy Pokémon and wild encounters now display on National Dex 1.2.x** — the Opponent panel showed "No enemy data" in battle and wild encounters were recorded as "???", because the in-battle Pokémon record was also enlarged. The tracker now reads it correctly, so enemy stats, types, and moves appear and encounters are logged.
+- **Learnset "Moves learned" counter fixed on National Dex 1.2.x** — the move-learning progress read as a glitchy total with no remaining count. 1.2.x widened its level-up move data, which the tracker now reads properly, so learned/total and the next move to learn are correct.
+- **Held evolution items now show their names on National Dex 1.2.x** — items like Dusk Stone, Ice Stone, Razor Claw, and other new evolution items appeared as "???" because Nat. Dex reuses some internal item slots for them. They now display the correct names.
+
 ## [3.8.0] - 2026-08-23
 
 ### Fixed
